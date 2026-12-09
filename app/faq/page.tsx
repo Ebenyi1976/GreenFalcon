@@ -5,9 +5,8 @@ import { site } from "@/lib/site";
 
 export const metadata = pageMetadata("faq", "/faq");
 
-// TODO: confirm these answers match your policies before launch:
-//  Employers #1 (how fast), #3 (who pays / one invoice), #4 (replacement), #5 (temp-to-hire terms)
-//  Job seekers #4 (how workers get paid)
+// Confirmed Dec 2026 with owner: #1 keep "depends" wording; #3 one invoice; #4 replacements;
+// #5 no fee mentioned; job seekers #4 paid weekly.
 
 export default function FaqPage() {
   const t = dict.faq;

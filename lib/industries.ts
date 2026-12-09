@@ -8,9 +8,8 @@ export const industryList = [
   { key: "turnover", Icon: KeyIcon },
   { key: "events", Icon: EventIcon },
   { key: "general", Icon: GearIcon },
-  // TODO: confirm — In California, providing licensed security guards requires a BSIS
-  // Private Patrol Operator (PPO) license. Copy for this card only describes non-guard
-  // support roles. Confirm the roles you offer before launch.
+  // Confirmed Dec 2026: non-guard support roles only (front desk, check-in, parking, access).
+  // Providing licensed security guards in California requires a BSIS PPO license.
   { key: "security", Icon: ShieldIcon },
 ] as const;
 

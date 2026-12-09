@@ -126,9 +126,9 @@
     "items": {
       "warehouse": {
         "name": "Warehouse & Light Industrial",
-        "short": "Pickers, packers, loaders and forklift operators.",
+        "short": "Pickers, packers, loaders and shipping helpers.",
         "text": "Southeast LA is full of warehouses and distribution centers. We send workers who show up on time and are ready to move product. Great for busy seasons, big orders or covering absences.",
-        "roles": ["Pickers and packers", "Loaders and unloaders", "Forklift operators", "Shipping and receiving helpers", "Inventory counters"],
+        "roles": ["Pickers and packers", "Loaders and unloaders", "Shipping and receiving helpers", "Inventory counters"],
         "photo": "Warehouse worker with a handheld scanner"
       },
       "janitorial": {
@@ -252,7 +252,7 @@
       { "q": "Do I have to pay to apply?", "a": "No. Applying and working with us is always free for job seekers." },
       { "q": "Do I need experience?", "a": "Not always. Some jobs need experience, and many don't. Tell us what you've done and we'll find a good fit." },
       { "q": "What documents do I need?", "a": "A valid photo ID and documents that show you are authorized to work in the U.S. Bring them to the office — we never ask for them online." },
-      { "q": "How do I get paid?", "a": "We pay you directly. We'll explain the pay schedule and options when you start." },
+      { "q": "How do I get paid?", "a": "We pay you directly, every week. We'll explain the payment options when you start." },
       { "q": "Can I visit the office without an appointment?", "a": "Yes. Visit us Monday to Friday, 9am to 5pm, at 6816 Pacific Blvd #204 in Huntington Park." }
     ]
   },

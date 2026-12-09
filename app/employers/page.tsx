@@ -21,7 +21,7 @@ export default function EmployersPage() {
         <div className="grid gap-10 lg:grid-cols-2 lg:items-center">
           <div>
             <H2 id="types-heading">{t.typesTitle}</H2>
-            {/* TODO: confirm whether Direct Hire (permanent placement) is offered. If yes, add it to "employers.types" in both language files. */}
+            {/* Confirmed Dec 2026: Direct Hire is not offered. */}
             <ul className="mt-8 space-y-5">
               {t.types.map((type) => (
                 <li key={type.title} className="rounded-2xl border border-line p-6">
@@ -45,7 +45,7 @@ export default function EmployersPage() {
 
       <Section tint labelledBy="handle-heading">
         <H2 id="handle-heading">{t.handleTitle}</H2>
-        {/* TODO: confirm each item (recruiting, screening, payroll, replacements) matches how you work. */}
+        {/* Confirmed Dec 2026: recruiting, screening, payroll and replacements are all offered. */}
         <ul className="mt-8 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {t.handle.map((h) => (
             <li key={h.title} className="rounded-2xl bg-white p-6">
