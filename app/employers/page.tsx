@@ -1,7 +1,8 @@
+import Image from "next/image";
 import Link from "next/link";
 import { EmployerForm } from "@/components/Forms";
 import { CheckIcon, PhoneIcon } from "@/components/Icons";
-import { Container, H2, PageHeader, PhotoPlaceholder, Section } from "@/components/ui";
+import { Container, H2, PageHeader, Section } from "@/components/ui";
 import { dict } from "@/lib/text";
 import { industryList } from "@/lib/industries";
 import { pageMetadata } from "@/lib/seo";
@@ -30,7 +31,15 @@ export default function EmployersPage() {
               ))}
             </ul>
           </div>
-          <PhotoPlaceholder label={t.photo} placeholderText={dict.common.photoPlaceholder} className="aspect-[4/3] w-full" />
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl">
+            <Image
+              src="/images/employers.jpg"
+              alt={t.photo}
+              fill
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="object-cover object-[70%_center]"
+            />
+          </div>
         </div>
       </Section>
 

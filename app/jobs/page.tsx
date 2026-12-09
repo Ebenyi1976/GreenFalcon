@@ -1,8 +1,9 @@
+import Image from "next/image";
 import Link from "next/link";
 import jobsData from "@/content/jobs.json";
 import { ApplyForm } from "@/components/Forms";
 import { CheckIcon, PinIcon } from "@/components/Icons";
-import { ButtonLink, Container, H2, PageHeader, PhotoPlaceholder, Section } from "@/components/ui";
+import { ButtonLink, Container, H2, PageHeader, Section } from "@/components/ui";
 import { dict } from "@/lib/text";
 import { industryList } from "@/lib/industries";
 import { pageMetadata } from "@/lib/seo";
@@ -66,7 +67,15 @@ export default function JobsPage() {
             </ul>
           </div>
           <div className="space-y-6">
-            <PhotoPlaceholder label={t.photo} placeholderText={dict.common.photoPlaceholder} className="aspect-[4/3] w-full bg-white" />
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl">
+              <Image
+                src="/images/find-work.jpg"
+                alt={t.photo}
+                fill
+                sizes="(min-width: 1024px) 50vw, 100vw"
+                className="object-cover object-[60%_center]"
+              />
+            </div>
             <div className="rounded-2xl bg-white p-6">
               <h3 className="text-xl font-bold text-ink">{t.bringTitle}</h3>
               <p className="mt-2 text-muted">{t.bringIntro}</p>
