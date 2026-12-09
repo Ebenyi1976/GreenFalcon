@@ -13,7 +13,7 @@ export const site = {
   phoneE164: "+14242710040",
 
   // [PLACEHOLDER] Add your public email address. Leave "" to hide it on the site.
-  email: "",
+  email: "info@greenfalconstaffing.com",
 
   // [PLACEHOLDER] Paste full links, e.g. "https://www.facebook.com/yourpage". Leave "" to hide.
   facebook: "",

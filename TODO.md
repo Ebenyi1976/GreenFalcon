@@ -6,7 +6,7 @@ Check each box as you go. Search the code for `TODO: confirm` or `[PLACEHOLDER]`
 
 | # | Item | Where to put it |
 |---|---|---|
-| 1 | **Public email address** (shows in footer, Contact page, Privacy Policy) | `lib/site.ts` → `email`, and the two `[PLACEHOLDER]`s in `content/privacy.json` |
+| ~~1~~ | ✅ **Public email address** — done: info@greenfalconstaffing.com (shows in footer, Contact page, Privacy Policy) | `lib/site.ts` → `email`, and the two `[PLACEHOLDER]`s in `content/privacy.json` |
 | 2 | **Facebook link** | `lib/site.ts` → `facebook` |
 | 3 | **Instagram link** | `lib/site.ts` → `instagram` |
 | 4 | **WhatsApp number** (button appears on Contact page once set) | `lib/site.ts` → `whatsapp` (digits only, e.g. `14242710040`) |
