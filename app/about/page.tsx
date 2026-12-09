@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ButtonLink, H2, PageHeader, PhotoPlaceholder, Section } from "@/components/ui";
 import { dict } from "@/lib/text";
 import { pageMetadata } from "@/lib/seo";
@@ -18,7 +19,15 @@ export default function AboutPage() {
               {t.story.map((p) => <p key={p}>{p}</p>)}
             </div>
           </div>
-          <PhotoPlaceholder label={t.officePhoto} placeholderText={dict.common.photoPlaceholder} className="aspect-[4/3] w-full" />
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl">
+            <Image
+              src="/images/about.jpg"
+              alt={t.officePhoto}
+              fill
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="object-cover"
+            />
+          </div>
         </div>
       </Section>
 
