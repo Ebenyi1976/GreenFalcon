@@ -1,6 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
 import { ArrowIcon, CheckIcon, PhoneIcon } from "@/components/Icons";
-import { ButtonLink, Container, H2, PhotoPlaceholder, Section } from "@/components/ui";
+import { ButtonLink, Container, H2, Section } from "@/components/ui";
 import { dict } from "@/lib/text";
 import { industryList } from "@/lib/industries";
 import { pageMetadata } from "@/lib/seo";
@@ -34,7 +35,16 @@ export default function HomePage() {
               <PhoneIcon className="h-5 w-5" /> {c.callUs}: {site.phoneDisplay}
             </a>
           </div>
-          <PhotoPlaceholder label={t.heroPhoto} placeholderText={c.photoPlaceholder} className="aspect-[4/3] w-full" />
+          <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl">
+            <Image
+              src="/images/home-hero.jpg"
+              alt={t.heroPhoto}
+              fill
+              priority
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="object-cover"
+            />
+          </div>
         </Container>
       </section>
 
