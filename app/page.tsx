@@ -31,9 +31,6 @@ export default function HomePage() {
                 {c.lookingForWork}
               </ButtonLink>
             </div>
-            <a href={site.phoneHref} className="mt-6 inline-flex items-center gap-2 font-semibold text-brand hover:underline">
-              <PhoneIcon className="h-5 w-5" /> {c.callUs}: {site.phoneDisplay}
-            </a>
           </div>
           <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl">
             <Image
