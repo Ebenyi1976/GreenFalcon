@@ -1,0 +1,14 @@
+{
+  "_howTo": "To post a job: copy the example below, change the text, and set \"active\" to true. To remove a job, set \"active\" to false or delete it. Keep the commas between jobs.",
+  "jobs": [
+    {
+      "id": "example-warehouse-picker",
+      "active": false,
+      "title": "Warehouse Picker / Packer",
+      "city": "Vernon",
+      "pay": "$XX.XX / hour",
+      "shift": "Mon–Fri, 7am–3:30pm",
+      "description": "Pick and pack orders, label boxes, keep the work area clean. Standing and lifting up to 40 lbs."
+    }
+  ]
+}

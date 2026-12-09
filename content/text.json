@@ -1,0 +1,338 @@
+{
+  "meta": {
+    "home": {
+      "title": "Temp Staffing Agency in Huntington Park, CA | Green Falcon Staffing",
+      "description": "Local temporary staffing for Southeast LA businesses. Warehouse, janitorial, property turnover, events and general labor workers from a team in Huntington Park."
+    },
+    "employers": {
+      "title": "Hire Temporary Workers in Southeast LA | Green Falcon Staffing",
+      "description": "Need workers? Temporary, temp-to-hire and seasonal staffing for businesses in Huntington Park, Vernon, Commerce and nearby cities. Call (424) 271-0040."
+    },
+    "jobs": {
+      "title": "Temporary Jobs in Huntington Park & Southeast LA | Green Falcon Staffing",
+      "description": "Looking for work? Apply online or visit our Huntington Park office. Warehouse, cleaning, events and general labor jobs. Free to apply."
+    },
+    "industries": {
+      "title": "Industries We Staff | Green Falcon Staffing",
+      "description": "Warehouse, janitorial, property turnover crews, events, general labor and security support staffing in Southeast Los Angeles."
+    },
+    "about": {
+      "title": "About Us | Green Falcon Staffing, Huntington Park",
+      "description": "A small, local staffing agency founded in 2023 in Huntington Park, CA. Real people who answer the phone."
+    },
+    "faq": {
+      "title": "Frequently Asked Questions | Green Falcon Staffing",
+      "description": "Answers for employers and job seekers: costs, how fast we send workers, what documents you need and more."
+    },
+    "contact": {
+      "title": "Contact Us | Green Falcon Staffing, Huntington Park",
+      "description": "Call (424) 271-0040 or visit 6816 Pacific Blvd #204, Huntington Park, CA 90255. Monday–Friday, 9am–5pm."
+    },
+    "privacy": {
+      "title": "Privacy Policy | Green Falcon Staffing",
+      "description": "How Green Falcon Staffing collects, uses and protects the information you share through our website."
+    },
+    "terms": {
+      "title": "Terms of Use | Green Falcon Staffing",
+      "description": "The terms that apply when you use the Green Falcon Staffing website."
+    },
+    "notFound": {
+      "title": "Page not found | Green Falcon Staffing",
+      "description": "This page does not exist."
+    }
+  },
+
+  "common": {
+    "skipToContent": "Skip to main content",
+    "callUs": "Call us",
+    "callNow": "Call now",
+    "needWorkers": "I Need Workers",
+    "lookingForWork": "I'm Looking for Work",
+    "requestWorkers": "Request Workers",
+    "applyNow": "Apply Now",
+    "learnMore": "Learn more",
+    "menu": "Menu",
+    "closeMenu": "Close menu",
+    "photoPlaceholder": "Photo placeholder",
+    "hoursShort": "Mon–Fri, 9am–5pm",
+    "whatsapp": "Message us on WhatsApp",
+    "email": "Email",
+    "phone": "Phone",
+    "address": "Address",
+    "hours": "Hours",
+    "getDirections": "Get directions",
+    "mapTitle": "Map of the Green Falcon Staffing office in Huntington Park",
+    "goHome": "Go to the home page"
+  },
+
+  "nav": {
+    "home": "Home",
+    "employers": "For Employers",
+    "jobs": "Find Work",
+    "industries": "Industries",
+    "about": "About",
+    "faq": "FAQ",
+    "contact": "Contact"
+  },
+
+  "footer": {
+    "tagline": "Local temporary staffing for Southeast LA, from a team right here in Huntington Park.",
+    "pages": "Pages",
+    "visit": "Visit us",
+    "rights": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "followUs": "Follow us"
+  },
+
+  "home": {
+    "heroTitle": "Local workers. Real people. Ready when you need them.",
+    "heroSubtitle": "Temporary staffing for Southeast LA businesses, from a team right here in Huntington Park.",
+    "heroPhoto": "Team of workers in safety vests at a local warehouse",
+    "trust": ["Since 2023", "100+ workers placed", "Local office in Huntington Park", "Real people answer the phone"],
+    "industriesTitle": "Industries we staff",
+    "industriesIntro": "Reliable people for the work Southeast LA runs on.",
+    "industriesLink": "See all industries",
+    "howTitle": "How it works",
+    "howEmployersTitle": "For employers",
+    "howEmployersSteps": [
+      { "title": "Tell us what you need", "text": "Call us or fill out a short form. How many people, what job, when and where." },
+      { "title": "We match and screen local workers", "text": "We pick people from our local team who fit the job." },
+      { "title": "Workers show up, we handle the paperwork", "text": "Your workers arrive ready. We take care of payroll and the paperwork." }
+    ],
+    "howSeekersTitle": "For job seekers",
+    "howSeekersSteps": [
+      { "title": "Apply online or visit our office", "text": "It takes a few minutes. Applying is free." },
+      { "title": "Quick interview", "text": "We talk about your experience, your schedule and the work you want." },
+      { "title": "Start working", "text": "When a job fits, we call you with the details." }
+    ],
+    "whyTitle": "Why a local agency?",
+    "whyPoints": [
+      { "title": "We know the area", "text": "We live and work in Southeast LA. We know the businesses, the streets and the people who want to work." },
+      { "title": "A real person, not an app", "text": "When you call, someone in our Huntington Park office answers. No call centers, no chatbots." },
+      { "title": "We're down the street", "text": "If something goes wrong, we're close by and we fix it fast." }
+    ],
+    "areaTitle": "Where we work",
+    "areaIntro": "Southeast Los Angeles and surrounding cities:",
+    "areaMore": "and greater Los Angeles County.",
+    "ctaTitle": "Need workers or need work?",
+    "ctaText": "Call us. A real person in Huntington Park will answer."
+  },
+
+  "industries": {
+    "title": "Industries we staff",
+    "intro": "We place reliable local workers in six main areas. Don't see your job here? Call us — we'll tell you honestly if we can help.",
+    "rolesLabel": "Typical roles",
+    "items": {
+      "warehouse": {
+        "name": "Warehouse & Light Industrial",
+        "short": "Pickers, packers, loaders and forklift operators.",
+        "text": "Southeast LA is full of warehouses and distribution centers. We send workers who show up on time and are ready to move product. Great for busy seasons, big orders or covering absences.",
+        "roles": ["Pickers and packers", "Loaders and unloaders", "Forklift operators", "Shipping and receiving helpers", "Inventory counters"],
+        "photo": "Warehouse worker with a handheld scanner"
+      },
+      "janitorial": {
+        "name": "Janitorial & Facility Cleaning",
+        "short": "Day and night cleaning for offices, plants and buildings.",
+        "text": "Clean buildings matter. We provide cleaning staff for offices, warehouses, factories and commercial buildings, for regular shifts or one-time deep cleans.",
+        "roles": ["Janitors", "Day porters", "Floor care helpers", "Restroom and break room cleaning", "Post-construction cleanup"],
+        "photo": "Cleaning crew mopping an office hallway"
+      },
+      "turnover": {
+        "name": "Property Turnover Crews",
+        "short": "Unit cleaning and make-ready between tenants.",
+        "text": "For property managers and landlords. When a tenant moves out, our crews get the unit cleaned and ready for the next one, so it doesn't sit empty.",
+        "roles": ["Unit cleaning", "Trash-out", "Basic make-ready", "Appliance and kitchen cleaning", "Common area cleanup"],
+        "photo": "Cleaning crew in an empty apartment"
+      },
+      "events": {
+        "name": "Events & Hospitality",
+        "short": "Setup, breakdown and event support staff.",
+        "text": "Extra hands for events, banquets and venues. Our workers help with setup, service support and cleanup so your event runs smoothly.",
+        "roles": ["Event setup and breakdown", "Banquet helpers", "Dishwashers", "Bussers", "Event cleanup crew"],
+        "photo": "Event staff setting up tables in a banquet hall"
+      },
+      "general": {
+        "name": "General Labor & Production",
+        "short": "Production line, assembly and general helpers.",
+        "text": "Factories and production plants need steady hands. We send general laborers for assembly lines, packaging, sorting and other hands-on work.",
+        "roles": ["Production line workers", "Assembly helpers", "Packaging and labeling", "Sorting and quality checks", "General helpers"],
+        "photo": "Production line workers packaging products"
+      },
+      "security": {
+        "name": "Security Staffing Support",
+        "short": "Support staff for properties, sites and events.",
+        "text": "We help businesses, properties and events with support staff such as front desk, check-in and access attendants. Tell us what you need and we'll confirm what we can provide.",
+        "roles": ["Front desk and lobby attendants", "Event check-in staff", "Parking attendants", "Access point attendants"],
+        "photo": "Front desk attendant greeting a visitor in a lobby"
+      }
+    }
+  },
+
+  "employers": {
+    "title": "Workers for your business, when you need them",
+    "intro": "Busy season? Someone called in sick? Big order coming? We send reliable local workers so you can keep things moving. You make one call. We handle the rest.",
+    "photo": "Supervisor giving instructions to a small team at a loading dock",
+    "typesTitle": "How we can staff you",
+    "types": [
+      { "title": "Temporary", "text": "Workers for a day, a week or longer. Pay only for the hours worked." },
+      { "title": "Temp-to-Hire", "text": "Try a worker on the job first. If it's a good fit, you can hire them." },
+      { "title": "Seasonal & short-term projects", "text": "Extra people for peak season, inventory counts, moves or one-time projects." }
+    ],
+    "handleTitle": "What we take care of",
+    "handle": [
+      { "title": "Recruiting", "text": "We find local people who want to work." },
+      { "title": "Screening", "text": "We interview and check that each worker fits the job." },
+      { "title": "Payroll", "text": "We pay the workers, so you don't have to add them to your payroll." },
+      { "title": "Replacements", "text": "If a worker can't make it, we work to send a replacement." }
+    ],
+    "formTitle": "Request workers",
+    "formIntro": "Tell us what you need. We'll call you back during business hours. Prefer to talk now? Call us.",
+    "industriesTitle": "Industries we cover"
+  },
+
+  "jobs": {
+    "title": "Looking for work? We can help.",
+    "intro": "We place people in local jobs across Southeast LA. Applying is free. You can apply online in a few minutes or visit our office in Huntington Park.",
+    "photo": "Smiling job seeker talking with a staffing coordinator at a desk",
+    "typesTitle": "Types of work",
+    "bringTitle": "What to bring to the office",
+    "bringIntro": "When you come in for your interview, please bring:",
+    "bringItems": [
+      "A valid photo ID",
+      "Documents that show you are authorized to work in the U.S."
+    ],
+    "bringNote": "For your safety, we never ask for your Social Security number or ID numbers online. We only collect those in person at our office.",
+    "openTitle": "Open positions",
+    "openEmpty": "No current postings — apply anyway and we'll contact you when something fits.",
+    "pay": "Pay",
+    "shift": "Shift",
+    "location": "Location",
+    "applyTitle": "Apply online",
+    "applyIntro": "Fill out this short form. We'll call you to set up a quick interview.",
+    "free": "Applying is always free."
+  },
+
+  "about": {
+    "title": "A small agency that knows Southeast LA",
+    "intro": "Green Falcon Staffing started in 2023 in Huntington Park. We are a small, local team — not a national chain and not an app.",
+    "storyTitle": "Our story",
+    "story": [
+      "We started Green Falcon Staffing because local businesses needed reliable workers, and local people needed good jobs close to home.",
+      "Since 2023, we have placed more than 100 workers with businesses in Huntington Park and nearby cities.",
+      "When you call, you talk to someone who knows the area and knows our workers by name."
+    ],
+    "valuesTitle": "What we care about",
+    "values": [
+      { "title": "Local focus", "text": "We work with businesses and workers in our own community." },
+      { "title": "A real person on the phone", "text": "When you call, someone in our Huntington Park office answers." },
+      { "title": "Straight talk", "text": "We tell you what we can do, and we do it." }
+    ],
+    "ownerTitle": "A note from the owner",
+    "ownerNote": "[PLACEHOLDER — owner note coming soon]",
+    "ownerName": "[PLACEHOLDER — owner name and title]",
+    "ownerPhoto": "Portrait in the Huntington Park office",
+    "officePhoto": "Outside of the office building on Pacific Blvd"
+  },
+
+  "faq": {
+    "title": "Frequently asked questions",
+    "intro": "Can't find your answer? Call us at (424) 271-0040.",
+    "employersTitle": "For employers",
+    "seekersTitle": "For job seekers",
+    "employers": [
+      { "q": "How fast can you send workers?", "a": "It depends on the job and how many people you need. Call us as early as you can and we'll tell you honestly when we can have people there." },
+      { "q": "What does it cost?", "a": "Call us for a quote. Rates depend on the role and schedule." },
+      { "q": "Who pays the workers?", "a": "We do. Workers are on our payroll, and we send you one invoice for the hours worked." },
+      { "q": "What if a worker isn't a good fit?", "a": "Call us right away. We'll talk about what went wrong and work to send someone else." },
+      { "q": "Can I hire a temp worker permanently?", "a": "Yes. Many businesses use temp-to-hire to try a worker first. Ask us about the details." },
+      { "q": "What areas do you serve?", "a": "Huntington Park, Vernon, Commerce, South Gate, Bell, Maywood, Cudahy, Downey, Lynwood, East LA and greater Los Angeles County." }
+    ],
+    "seekers": [
+      { "q": "Do I have to pay to apply?", "a": "No. Applying and working with us is always free for job seekers." },
+      { "q": "Do I need experience?", "a": "Not always. Some jobs need experience, and many don't. Tell us what you've done and we'll find a good fit." },
+      { "q": "What documents do I need?", "a": "A valid photo ID and documents that show you are authorized to work in the U.S. Bring them to the office — we never ask for them online." },
+      { "q": "How do I get paid?", "a": "We pay you directly. We'll explain the pay schedule and options when you start." },
+      { "q": "Can I visit the office without an appointment?", "a": "Yes. Visit us Monday to Friday, 9am to 5pm, at 6816 Pacific Blvd #204 in Huntington Park." }
+    ]
+  },
+
+  "contact": {
+    "title": "Contact us",
+    "intro": "Call, stop by or send us a message. A real person will get back to you.",
+    "formTitle": "Send us a message",
+    "formIntro": "For worker requests or job applications, the forms on the Employers and Find Work pages are fastest."
+  },
+
+  "forms": {
+    "required": "required",
+    "optional": "optional",
+    "submit": "Send",
+    "submitRequest": "Send request",
+    "submitApplication": "Send application",
+    "sending": "Sending…",
+    "select": "Select…",
+    "yes": "Yes",
+    "no": "No",
+    "successTitle": "Thank you!",
+    "successEmployer": "We got your request. We'll call you back during business hours (Mon–Fri, 9am–5pm). Need help sooner? Call (424) 271-0040.",
+    "successApply": "We got your application. We'll call you to set up a quick interview. You can also visit our office Monday to Friday, 9am–5pm.",
+    "successContact": "We got your message and will get back to you soon.",
+    "errorTitle": "Something went wrong",
+    "errorGeneric": "We couldn't send your form. Please try again or call us at (424) 271-0040.",
+    "errorFix": "Please fix the fields marked below.",
+    "errors": {
+      "required": "This field is required.",
+      "email": "Please enter a valid email address.",
+      "phone": "Please enter a valid phone number.",
+      "number": "Please enter a number.",
+      "fileType": "Please upload a PDF, DOC or DOCX file.",
+      "fileSize": "The file is too large. The limit is 4 MB.",
+      "choose": "Please choose at least one option."
+    },
+    "fields": {
+      "companyName": "Company name",
+      "contactName": "Contact name",
+      "name": "Full name",
+      "phone": "Phone",
+      "email": "Email",
+      "industry": "Industry",
+      "industryOther": "Other",
+      "workers": "Number of workers",
+      "startDate": "Start date",
+      "location": "Job location (city)",
+      "jobDescription": "Short job description",
+      "jobDescriptionHint": "Duties, schedule, pay range if you know it, and anything workers should bring.",
+      "city": "City where you live",
+      "workTypes": "Types of work you're interested in",
+      "availability": "Availability",
+      "days": "Days",
+      "shifts": "Shifts",
+      "weekdays": "Weekdays",
+      "weekends": "Weekends",
+      "morning": "Morning",
+      "afternoon": "Afternoon",
+      "night": "Night",
+      "transport": "Do you have reliable transportation?",
+      "experience": "Tell us about your work experience",
+      "experienceHint": "A few lines are enough.",
+      "resume": "Resume",
+      "resumeHint": "PDF, DOC or DOCX. Max 4 MB.",
+      "message": "Message",
+      "privacyNote": "Do not include your Social Security number, date of birth, ID numbers or immigration information. We only collect those in person at our office.",
+      "consent": "By sending this form you agree to our Privacy Policy."
+    }
+  },
+
+  "legal": {
+    "draftNotice": "DRAFT — for owner and legal review before publishing.",
+    "lastUpdated": "Last updated",
+    "privacyTitle": "Privacy Policy",
+    "termsTitle": "Terms of Use"
+  },
+
+  "notFound": {
+    "title": "We couldn't find that page",
+    "text": "The page may have moved. Try the home page or give us a call."
+  }
+}
