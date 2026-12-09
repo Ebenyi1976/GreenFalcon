@@ -165,19 +165,39 @@ export default function HomePage() {
         </div>
       </Section>
 
-      {/* 7. Final call to action */}
-      <section className="bg-brand py-16 text-white sm:py-20">
-        <Container className="text-center">
-          <h2 className="text-3xl font-bold sm:text-4xl">{t.ctaTitle}</h2>
-          <p className="mt-3 text-lg text-white/90">{t.ctaText}</p>
-          <a href={site.phoneHref} className="mt-6 inline-flex items-center gap-3 text-3xl font-bold hover:underline sm:text-4xl">
-            <PhoneIcon className="h-8 w-8" /> {site.phoneDisplay}
-          </a>
-          <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
-            <ButtonLink href={"/employers"} variant="light">{c.needWorkers}</ButtonLink>
-            <ButtonLink href={"/jobs"} className="border-2 border-white bg-transparent hover:bg-white/10">
-              {c.lookingForWork}
-            </ButtonLink>
+      {/* 7. Final call to action — light style so it stands apart from the green footer */}
+      <section aria-labelledby="cta-heading" className="bg-white py-16 sm:py-20">
+        <Container>
+          <div className="grid items-center gap-10 rounded-3xl border border-line p-8 shadow-sm sm:p-12 lg:grid-cols-[1fr_1.1fr]">
+            <div>
+              <h2 id="cta-heading" className="text-3xl font-bold tracking-tight text-ink sm:text-4xl">{t.ctaTitle}</h2>
+              <p className="mt-3 text-lg text-muted">{t.ctaText}</p>
+              <a href={site.phoneHref} className="mt-6 inline-flex items-center gap-3 text-3xl font-bold text-brand hover:underline">
+                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-tint">
+                  <PhoneIcon className="h-6 w-6" />
+                </span>
+                {site.phoneDisplay}
+              </a>
+              <p className="mt-2 text-muted">{c.hoursShort}</p>
+            </div>
+            <div className="grid gap-4">
+              {[
+                { href: "/employers", title: c.needWorkers, text: t.ctaEmployersText },
+                { href: "/jobs", title: c.lookingForWork, text: t.ctaSeekersText },
+              ].map((o) => (
+                <Link
+                  key={o.href}
+                  href={o.href}
+                  className="group flex items-center justify-between gap-4 rounded-2xl bg-tint p-6 transition hover:bg-brand hover:text-white focus-visible:bg-brand focus-visible:text-white"
+                >
+                  <span>
+                    <span className="block text-xl font-bold text-brand group-hover:text-white group-focus-visible:text-white">{o.title}</span>
+                    <span className="mt-1 block text-muted group-hover:text-white/90 group-focus-visible:text-white/90">{o.text}</span>
+                  </span>
+                  <ArrowIcon className="h-6 w-6 shrink-0 text-brand transition group-hover:translate-x-1 group-hover:text-white group-focus-visible:text-white" />
+                </Link>
+              ))}
+            </div>
           </div>
         </Container>
       </section>
