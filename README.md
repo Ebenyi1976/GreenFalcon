@@ -80,7 +80,7 @@ Every gray dashed box that says **PHOTO PLACEHOLDER** shows what photo belongs t
 
 Or just send the photos to Claude and ask it to place them — that's the easiest way.
 
-Photos in use: `home-hero.jpg`, `employers.jpg`, `find-work.jpg`, `about.jpg`. The only placeholder left is the owner portrait on the About page.
+Photos in use: `home-hero.jpg`, `employers.jpg`, `find-work.jpg`, `about.jpg`. The owner note section on About is removed for now; ask Claude to add it back with a photo.
 
 ## How to swap the logo
 

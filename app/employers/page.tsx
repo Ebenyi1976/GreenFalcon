@@ -77,7 +77,7 @@ export default function EmployersPage() {
             <PhoneIcon className="h-5 w-5" /> {site.phoneDisplay}
           </a>
           <div className="mt-8">
-            <EmployerForm dict={dict} />
+            <EmployerForm dict={{ forms: dict.forms, industries: dict.industries }} />
           </div>
         </Container>
       </section>

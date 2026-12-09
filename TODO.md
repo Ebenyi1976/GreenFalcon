@@ -10,9 +10,9 @@ Check each box as you go. Search the code for `TODO: confirm` or `[PLACEHOLDER]`
 | 2 | **Facebook link** | `lib/site.ts` → `facebook` |
 | 3 | **Instagram link** | `lib/site.ts` → `instagram` |
 | 4 | **WhatsApp number** (button appears on Contact page once set) | `lib/site.ts` → `whatsapp` (digits only, e.g. `14242710040`) |
-| 5 | **Owner note** for the About page (2–4 sentences) | `content/text.json` → `about.ownerNote` |
-| 6 | **Owner name and title** | `content/text.json` → `about.ownerName` |
-| 7 | **Photos** — Home, Employers, Find Work and About are done; Industries photos removed. Only the **owner portrait** on About is left | `public/images/` — see README "How to swap the photos" |
+| 5 | *(Optional, later)* **Owner note** — section removed for now; send text + photo to add it back | `content/text.json` → `about.ownerNote` |
+| 6 | *(Optional, later)* **Owner name and title** — only needed if the owner section comes back | `content/text.json` → `about.ownerName` |
+| 7 | **Photos** — Home, Employers, Find Work and About are done; Industries photos removed. Owner section on About removed for now (no placeholders left) | `public/images/` — see README "How to swap the photos" |
 | 8 | **Data retention period** for the Privacy Policy (e.g. "applications kept 2 years") | `content/privacy.json` |
 | 9 | **Google Search Console verification code** (optional, see DEPLOY.md step 7) | `app/layout.tsx` → `verification` |
 | 10 | **Email to receive form submissions** | Vercel environment variable `CONTACT_TO_EMAIL` (DEPLOY.md step 4) |

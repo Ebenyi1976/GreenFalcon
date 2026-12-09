@@ -13,6 +13,8 @@ const inputCls =
   "mt-1.5 block w-full rounded-lg border border-line bg-white px-4 py-3 text-base text-ink placeholder:text-muted/70 focus:border-brand focus:outline-none focus:ring-2 focus:ring-brand/30 aria-[invalid=true]:border-red-700";
 
 type F = Dictionary["forms"];
+/** Only the text the forms need (keeps the rest of the site text out of the page code). */
+type FormText = Pick<Dictionary, "forms" | "industries">;
 
 // ── Shared pieces ─────────────────────────────────────────────
 
@@ -137,7 +139,7 @@ function PrivacyNote({ f }: { f: F }) {
 
 // ── Employer: Request Workers ─────────────────────────────────
 
-export function EmployerForm({ dict }: { dict: Dictionary }) {
+export function EmployerForm({ dict }: { dict: FormText }) {
   const f = dict.forms;
   const [state, action, pending] = useActionState(requestWorkers, initial);
   const e = (k: string) => (state.errors?.[k] ? f.errors[state.errors[k]] : undefined);
@@ -200,7 +202,7 @@ export function EmployerForm({ dict }: { dict: Dictionary }) {
 
 // ── Job seekers: Application ──────────────────────────────────
 
-export function ApplyForm({ dict }: { dict: Dictionary }) {
+export function ApplyForm({ dict }: { dict: FormText }) {
   const f = dict.forms;
   const [state, action, pending] = useActionState(applyForWork, initial);
   const e = (k: string) => (state.errors?.[k] ? f.errors[state.errors[k]] : undefined);
@@ -329,7 +331,7 @@ export function ApplyForm({ dict }: { dict: Dictionary }) {
 
 // ── General contact form ──────────────────────────────────────
 
-export function ContactForm({ dict }: { dict: Dictionary }) {
+export function ContactForm({ dict }: { dict: FormText }) {
   const f = dict.forms;
   const [state, action, pending] = useActionState(sendContact, initial);
   const e = (k: string) => (state.errors?.[k] ? f.errors[state.errors[k]] : undefined);

@@ -96,7 +96,7 @@ export default function JobsPage() {
           <H2 id="apply-heading">{t.applyTitle}</H2>
           <p className="mt-3 text-lg text-muted">{t.applyIntro}</p>
           <div className="mt-8">
-            <ApplyForm dict={dict} />
+            <ApplyForm dict={{ forms: dict.forms, industries: dict.industries }} />
           </div>
         </Container>
       </section>

@@ -1,5 +1,7 @@
 import Image from "next/image";
-import { ButtonLink, H2, PageHeader, PhotoPlaceholder, Section } from "@/components/ui";
+import { PhoneIcon } from "@/components/Icons";
+import { ButtonLink, H2, PageHeader, Section } from "@/components/ui";
+import { site } from "@/lib/site";
 import { dict } from "@/lib/text";
 import { pageMetadata } from "@/lib/seo";
 
@@ -43,19 +45,17 @@ export default function AboutPage() {
         </div>
       </Section>
 
-      {/* [PLACEHOLDER] Owner note and photo — edit "about.ownerNote" / "about.ownerName" in content/text.json */}
-      <Section labelledBy="owner-heading">
-        <div className="grid gap-10 md:grid-cols-[280px_1fr] md:items-center">
-          <PhotoPlaceholder label={t.ownerPhoto} placeholderText={dict.common.photoPlaceholder} className="aspect-square w-full max-w-[280px]" />
-          <div>
-            <H2 id="owner-heading">{t.ownerTitle}</H2>
-            <blockquote className="mt-4 border-l-4 border-brand pl-5 text-lg text-ink">{t.ownerNote}</blockquote>
-            <p className="mt-3 font-semibold text-muted">{t.ownerName}</p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <ButtonLink href={"/employers"}>{dict.common.needWorkers}</ButtonLink>
-              <ButtonLink href={"/jobs"} variant="secondary">{dict.common.lookingForWork}</ButtonLink>
-            </div>
-          </div>
+      {/* Owner note section removed for now. The text is still saved in content/text.json
+          ("about.ownerTitle", "ownerNote", "ownerName") — ask to add it back with a photo. */}
+      <Section labelledBy="about-cta-heading" className="text-center">
+        <H2 id="about-cta-heading">{dict.home.ctaTitle}</H2>
+        <p className="mt-3 text-lg text-muted">{dict.home.ctaText}</p>
+        <a href={site.phoneHref} className="mt-4 inline-flex items-center gap-2 text-2xl font-bold text-brand hover:underline">
+          <PhoneIcon className="h-6 w-6" /> {site.phoneDisplay}
+        </a>
+        <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row">
+          <ButtonLink href="/employers">{dict.common.needWorkers}</ButtonLink>
+          <ButtonLink href="/jobs" variant="secondary">{dict.common.lookingForWork}</ButtonLink>
         </div>
       </Section>
     </>

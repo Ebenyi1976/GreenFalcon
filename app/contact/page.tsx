@@ -76,7 +76,7 @@ export default function ContactPage() {
             <H2>{t.formTitle}</H2>
             <p className="mt-3 text-muted">{t.formIntro}</p>
             <div className="mt-8">
-              <ContactForm dict={dict} />
+              <ContactForm dict={{ forms: dict.forms, industries: dict.industries }} />
             </div>
           </div>
         </Container>
