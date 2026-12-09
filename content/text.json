@@ -10,7 +10,7 @@
     },
     "jobs": {
       "title": "Temporary Jobs in Huntington Park & Southeast LA | Green Falcon Staffing",
-      "description": "Looking for work? Apply online or visit our Huntington Park office. Warehouse, cleaning, events and general labor jobs. Free to apply."
+      "description": "Looking for work? Apply online or call us for an appointment at our Huntington Park office. Warehouse, cleaning, events and general labor jobs. Free to apply."
     },
     "industries": {
       "title": "Industries We Staff | Green Falcon Staffing",
@@ -26,7 +26,7 @@
     },
     "contact": {
       "title": "Contact Us | Green Falcon Staffing, Huntington Park",
-      "description": "Call (424) 271-0040 or visit 6816 Pacific Blvd #204, Huntington Park, CA 90255. Monday–Friday, 9am–5pm."
+      "description": "Call (424) 271-0040 to make an appointment. 6816 Pacific Blvd #204, Huntington Park, CA 90255. Monday–Friday, 9am–5pm."
     },
     "privacy": {
       "title": "Privacy Policy | Green Falcon Staffing",
@@ -102,7 +102,7 @@
     ],
     "howSeekersTitle": "For job seekers",
     "howSeekersSteps": [
-      { "title": "Apply online or visit our office", "text": "It takes a few minutes. Applying is free." },
+      { "title": "Apply online or call us", "text": "It takes a few minutes. Applying is free." },
       { "title": "Quick interview", "text": "We talk about your experience, your schedule and the work you want." },
       { "title": "Start working", "text": "When a job fits, we call you with the details." }
     ],
@@ -118,7 +118,7 @@
     "ctaTitle": "Need workers or need work?",
     "ctaText": "Call us. A real person in Huntington Park will answer.",
     "ctaEmployersText": "Tell us what you need and we'll call you back.",
-    "ctaSeekersText": "Apply in a few minutes, or visit our office."
+    "ctaSeekersText": "Apply in a few minutes, or call us for an appointment."
   },
 
   "industries": {
@@ -195,7 +195,7 @@
 
   "jobs": {
     "title": "Looking for work? We can help.",
-    "intro": "We place people in local jobs across Southeast LA. Applying is free. You can apply online in a few minutes or visit our office in Huntington Park.",
+    "intro": "We place people in local jobs across Southeast LA. Applying is free. You can apply online in a few minutes, or call us to make an appointment at our Huntington Park office.",
     "photo": "A staffing coordinator going over paperwork with a job seeker at a desk",
     "typesTitle": "Types of work",
     "bringTitle": "What to bring to the office",
@@ -255,13 +255,13 @@
       { "q": "Do I need experience?", "a": "Not always. Some jobs need experience, and many don't. Tell us what you've done and we'll find a good fit." },
       { "q": "What documents do I need?", "a": "A valid photo ID and documents that show you are authorized to work in the U.S. Bring them to the office — we never ask for them online." },
       { "q": "How do I get paid?", "a": "We pay you directly, every week. We'll explain the payment options when you start." },
-      { "q": "Can I visit the office without an appointment?", "a": "Yes. Visit us Monday to Friday, 9am to 5pm, at 6816 Pacific Blvd #204 in Huntington Park." }
+      { "q": "Do I need an appointment to visit the office?", "a": "Yes. Please call us at (424) 271-0040 to make an appointment before you come in. Our office is at 6816 Pacific Blvd #204 in Huntington Park, open Monday to Friday, 9am to 5pm." }
     ]
   },
 
   "contact": {
     "title": "Contact us",
-    "intro": "Call, stop by or send us a message. A real person will get back to you.",
+    "intro": "Call us or send us a message. A real person will get back to you.",
     "formTitle": "Send us a message",
     "formIntro": "For worker requests or job applications, the forms on the Employers and Find Work pages are fastest."
   },
@@ -278,7 +278,7 @@
     "no": "No",
     "successTitle": "Thank you!",
     "successEmployer": "We got your request. We'll call you back during business hours (Mon–Fri, 9am–5pm). Need help sooner? Call (424) 271-0040.",
-    "successApply": "We got your application. We'll call you to set up a quick interview. You can also visit our office Monday to Friday, 9am–5pm.",
+    "successApply": "We got your application. We'll call you to set up a quick interview.",
     "successContact": "We got your message and will get back to you soon.",
     "errorTitle": "Something went wrong",
     "errorGeneric": "We couldn't send your form. Please try again or call us at (424) 271-0040.",

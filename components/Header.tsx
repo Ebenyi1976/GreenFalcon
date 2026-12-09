@@ -34,7 +34,7 @@ export default function Header({ nav, common }: Props) {
     <header className="sticky top-0 z-50 border-b border-line bg-white/95 backdrop-blur">
       <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between gap-3 px-5 sm:h-20 sm:px-8">
         <Link href="/" className="shrink-0" aria-label={`${site.name} — ${nav.home}`}>
-          <Image src="/logo.png" alt={site.name} width={468} height={194} priority className="h-10 w-auto sm:h-12" />
+          <Image src="/logo.png" alt={site.name} width={468} height={194} priority className="h-12 w-auto sm:h-16" />
         </Link>
 
         <nav aria-label="Main" className="hidden lg:block">
