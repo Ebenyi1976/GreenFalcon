@@ -80,7 +80,7 @@ Every gray dashed box that says **PHOTO PLACEHOLDER** shows what photo belongs t
 
 Or just send the photos to Claude and ask it to place them — that's the easiest way.
 
-Where the placeholders are: Home (hero), Employers, Find Work, Industries (one per industry), About (office + owner portrait).
+Photos in use: `home-hero.jpg`, `employers.jpg`, `find-work.jpg`, `about.jpg`. The only placeholder left is the owner portrait on the About page.
 
 ## How to swap the logo
 

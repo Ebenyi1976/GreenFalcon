@@ -12,7 +12,7 @@ Check each box as you go. Search the code for `TODO: confirm` or `[PLACEHOLDER]`
 | 4 | **WhatsApp number** (button appears on Contact page once set) | `lib/site.ts` → `whatsapp` (digits only, e.g. `14242710040`) |
 | 5 | **Owner note** for the About page (2–4 sentences) | `content/text.json` → `about.ownerNote` |
 | 6 | **Owner name and title** | `content/text.json` → `about.ownerName` |
-| 7 | **Photos** — 11 placeholders (hero, employers, job seekers, 6 industries, office, owner portrait) | `public/images/` — see README "How to swap the photos" |
+| 7 | **Photos** — Home, Employers, Find Work and About are done; Industries photos removed. Only the **owner portrait** on About is left | `public/images/` — see README "How to swap the photos" |
 | 8 | **Data retention period** for the Privacy Policy (e.g. "applications kept 2 years") | `content/privacy.json` |
 | 9 | **Google Search Console verification code** (optional, see DEPLOY.md step 7) | `app/layout.tsx` → `verification` |
 | 10 | **Email to receive form submissions** | Vercel environment variable `CONTACT_TO_EMAIL` (DEPLOY.md step 4) |
