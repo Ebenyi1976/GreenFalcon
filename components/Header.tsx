@@ -25,6 +25,7 @@ export default function Header({ nav, common }: Props) {
     { href: "/industries", label: nav.industries },
     { href: "/about", label: nav.about },
     { href: "/faq", label: nav.faq },
+    { href: "/tips", label: nav.tips },
     { href: "/contact", label: nav.contact },
   ];
 

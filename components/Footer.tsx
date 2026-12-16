@@ -13,6 +13,7 @@ export default function Footer({ dict }: { dict: Dictionary }) {
     { href: "/industries", label: dict.nav.industries },
     { href: "/about", label: dict.nav.about },
     { href: "/faq", label: dict.nav.faq },
+    { href: "/tips", label: dict.nav.tips },
     { href: "/contact", label: dict.nav.contact },
   ];
 

@@ -24,6 +24,10 @@
       "title": "Frequently Asked Questions | Green Falcon Staffing",
       "description": "Answers for employers and job seekers: costs, how fast we send workers, what documents you need and more."
     },
+    "tips": {
+      "title": "Job Search & Staffing Tips | Green Falcon Staffing",
+      "description": "Practical tips for job seekers and employers in Huntington Park and Southeast LA: temp job interviews, first days at a warehouse job, seasonal staffing and more."
+    },
     "contact": {
       "title": "Contact Us | Green Falcon Staffing, Huntington Park",
       "description": "Call (424) 271-0040 to make an appointment. 6816 Pacific Blvd #204, Huntington Park, CA 90255. Monday–Friday, 9am–5pm."
@@ -72,6 +76,7 @@
     "industries": "Industries",
     "about": "About",
     "faq": "FAQ",
+    "tips": "Tips",
     "contact": "Contact"
   },
 

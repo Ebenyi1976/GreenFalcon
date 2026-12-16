@@ -17,6 +17,7 @@ Other guides in this folder:
 | Any text on the site | `content/text.json` |
 | Phone, email, address, social links, WhatsApp, service cities | `lib/site.ts` |
 | Job postings | `content/jobs.json` |
+| Tips articles | `content/tips.json` |
 | Privacy Policy text | `content/privacy.json` |
 | Terms of Use text | `content/terms.json` |
 | Logo | `public/logo.png` (and `public/logo-white.png` for the green footer) |
@@ -63,6 +64,20 @@ Open `content/jobs.json`. Each job looks like this:
 The file ships with one example job set to `"active": false`, so you can copy it.
 
 ---
+
+## How to add or edit a tip
+
+Tips live in `content/tips.json` and show at **/tips** (in the top menu).
+
+- **Edit a tip:** change the words between the quotes.
+- **Add a tip:** copy a whole article block (from `{` to `}`) inside `"articles"`, paste it after the last one with a comma between, then change:
+  - `slug`: the web address, short and lowercase with dashes (e.g. `forklift-safety-basics` → greenfalconstaffing.com/tips/forklift-safety-basics)
+  - `audience`: `"seekers"` or `"employers"`
+  - `date`: today's date as `YYYY-MM-DD`
+  - `title`, `description` (shows in Google), `summary` (shows on the card), and the `sections`
+- New tips are added to the sitemap and Google data automatically.
+
+**Why tips help:** Google and AI assistants (ChatGPT, Gemini, Perplexity) find businesses through useful pages that answer real questions. A new tip every month or two — about questions people actually ask you on the phone — is one of the best things you can do for search.
 
 ## How to swap the photos
 

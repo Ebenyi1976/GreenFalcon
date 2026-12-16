@@ -1,0 +1,274 @@
+{
+  "_note": "Tips articles. Edit the text between the quotes. To add an article, copy one whole { ... } block in \"articles\", give it a new \"slug\" (short, lowercase, words joined by dashes — it becomes the web address), and set \"audience\" to \"seekers\" or \"employers\". Each section has a heading (h), paragraphs (p) and an optional bullet list (list).",
+
+  "title": "Tips for job seekers and employers",
+  "intro": "Practical advice from our team in Huntington Park — for people looking for work in Southeast LA, and for the businesses that hire them.",
+  "seekersTitle": "For job seekers",
+  "employersTitle": "For employers",
+  "readMore": "Read the tip",
+  "backToTips": "All tips",
+  "published": "Published",
+  "minRead": "min read",
+
+  "seekersCtaTitle": "Looking for work?",
+  "seekersCtaText": "Applying with Green Falcon is free. Apply online in a few minutes, or call us to make an appointment at our office in Huntington Park.",
+  "employersCtaTitle": "Need workers?",
+  "employersCtaText": "Tell us what you need. We take care of recruiting, screening and payroll, and you get one invoice for the hours worked.",
+
+  "articles": [
+    {
+      "slug": "temp-job-interview-tips",
+      "audience": "seekers",
+      "date": "2026-12-16",
+      "title": "How to Get Ready for a Temp Job Interview",
+      "description": "Simple steps to prepare for a temp job interview in Southeast LA: what to bring, what to wear, and how to talk about your experience.",
+      "summary": "A short interview is often the first step to temp work. Here is how to show up prepared and make a good first impression.",
+      "sections": [
+        {
+          "h": "Why the interview matters",
+          "p": [
+            "At a staffing agency, the interview is how we get to know you: the work you have done, the shifts you can take and the kind of job you want. The better we understand you, the better we can match you to a job that fits."
+          ]
+        },
+        {
+          "h": "Bring the right documents",
+          "p": [
+            "Bring a valid photo ID and the documents that show you are authorized to work in the U.S. Having them with you can save a second trip."
+          ],
+          "list": [
+            "A valid photo ID",
+            "Documents that show you are authorized to work in the U.S.",
+            "A phone number where we can reach you",
+            "A short list of past jobs, with dates if you remember them"
+          ]
+        },
+        {
+          "h": "Know your availability",
+          "p": [
+            "Before you come in, think about which days and hours you can work, whether you can take early morning or night shifts, and how you will get to work. Clear answers help us find jobs you can actually take."
+          ]
+        },
+        {
+          "h": "Talk about what you can do",
+          "p": [
+            "You don't need a perfect resume. Talk about real tasks you have done: packing orders, cleaning, moving furniture, setting up events, using hand tools. Experience from family businesses or side jobs counts too."
+          ]
+        },
+        {
+          "h": "Dress neatly and be on time",
+          "p": [
+            "Clean, simple clothes are fine. Arrive a few minutes early. If something comes up and you will be late, call ahead. Being reliable is one of the things employers value most."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "first-day-warehouse-job",
+      "audience": "seekers",
+      "date": "2026-12-16",
+      "title": "Your First Day at a Warehouse Job: What to Bring and Expect",
+      "description": "Starting a warehouse or light industrial job in Southeast LA? What to wear, what to bring and how to make a good impression on your first day.",
+      "summary": "First days can feel stressful. A little preparation makes it easier and helps you start strong.",
+      "sections": [
+        {
+          "h": "Before your first day",
+          "p": [
+            "Confirm the address, start time and who to ask for when you arrive. Plan your route the night before and give yourself extra time — traffic and parking near warehouses can be unpredictable."
+          ]
+        },
+        {
+          "h": "What to wear",
+          "p": [
+            "Wear comfortable work clothes you can move in, and closed-toe shoes with a good grip. Some sites require safety boots, a safety vest or other gear — ask before your first day so you know what to bring."
+          ]
+        },
+        {
+          "h": "What to bring",
+          "list": [
+            "Your photo ID",
+            "A water bottle",
+            "A lunch or snack, if there's a meal break",
+            "Any safety gear the job requires",
+            "A charged phone (but keep it put away while you work)"
+          ]
+        },
+        {
+          "h": "On the job",
+          "p": [
+            "Listen carefully to the safety briefing and follow the site's rules. If you are not sure how to do something, ask — supervisors would much rather explain twice than have someone get hurt or make a costly mistake.",
+            "Stay busy, keep your area clean and take breaks when they are scheduled. Small things like these get noticed."
+          ]
+        },
+        {
+          "h": "After your shift",
+          "p": [
+            "Make sure you know your schedule for the next day. If there is a problem at the job site, tell your staffing coordinator so it can be fixed."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "temp-work-to-permanent-job",
+      "audience": "seekers",
+      "date": "2026-12-16",
+      "title": "How Temp Work Can Lead to a Permanent Job",
+      "description": "Temp jobs can open the door to permanent work. How temp-to-hire works and how to stand out while you're on assignment.",
+      "summary": "Many employers use temp work to find people they want to keep. Here is how to make the most of it.",
+      "sections": [
+        {
+          "h": "What temp-to-hire means",
+          "p": [
+            "In a temp-to-hire job, you start as a temporary worker. If the job is a good fit for you and the employer, they can offer to hire you directly. It's a chance for both sides to see how it works before making it permanent."
+          ]
+        },
+        {
+          "h": "How to stand out",
+          "list": [
+            "Show up on time, every day",
+            "Learn the names of your supervisor and coworkers",
+            "Ask questions when you're unsure, then remember the answer",
+            "Offer to help when your own work is done",
+            "Stay positive, even on busy or difficult days"
+          ]
+        },
+        {
+          "h": "Build experience, even on short jobs",
+          "p": [
+            "Every assignment adds to your experience: new skills, new references and new types of work you can add to your resume. Short jobs in different industries can help you find the kind of work you enjoy most."
+          ]
+        },
+        {
+          "h": "Let us know your goals",
+          "p": [
+            "If you are hoping for permanent work, tell us. Knowing your goals helps us look for jobs that fit where you want to go."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "plan-seasonal-staffing",
+      "audience": "employers",
+      "date": "2026-12-16",
+      "title": "How to Plan Seasonal Staffing for Your Busy Season",
+      "description": "A simple plan for seasonal and short-term staffing in Southeast LA: when to start, how many workers to request and how to onboard them quickly.",
+      "summary": "Peak seasons go smoother when staffing is planned ahead. A simple plan you can use every year.",
+      "sections": [
+        {
+          "h": "Look at last year",
+          "p": [
+            "Start with your own numbers: when did orders, events or move-outs spike last year? Which weeks were you short-handed? Those dates are your planning calendar."
+          ]
+        },
+        {
+          "h": "Start early",
+          "p": [
+            "Reach out to your staffing partner well before the busy weeks. Many businesses in the same area get busy at the same time, so planning ahead helps you get the people you need."
+          ]
+        },
+        {
+          "h": "Be specific about the work",
+          "list": [
+            "Roles and the number of workers for each",
+            "Start date and expected end date",
+            "Shift times and days",
+            "Any physical requirements, like lifting",
+            "Required safety gear or dress code",
+            "Who workers should report to on day one"
+          ]
+        },
+        {
+          "h": "Make day one easy",
+          "p": [
+            "Have a short orientation ready: where to park, where to check in, the safety rules and who to ask for help. A smooth first day helps new workers become productive faster."
+          ]
+        },
+        {
+          "h": "Keep your best people in mind",
+          "p": [
+            "Seasonal work is a good chance to see who fits your team. If someone stands out, ask about temp-to-hire."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "write-a-clear-worker-request",
+      "audience": "employers",
+      "date": "2026-12-16",
+      "title": "How to Write a Clear Worker Request (and Get the Right People)",
+      "description": "What to include when you request temporary workers, so your staffing agency can send the right people the first time.",
+      "summary": "The clearer the request, the better the match. A simple checklist for your next order.",
+      "sections": [
+        {
+          "h": "Why details matter",
+          "p": [
+            "A request like \"two general laborers on Monday\" leaves a lot of questions. A few extra details help us choose workers who fit the job, show up prepared and can get started quickly."
+          ]
+        },
+        {
+          "h": "What to include",
+          "list": [
+            "Job title and main tasks",
+            "Number of workers",
+            "Start date, shift times and how long the job will last",
+            "The job site address and where to park",
+            "Physical requirements, like lifting or standing all day",
+            "Safety gear and dress code",
+            "Any experience or skills you need",
+            "Pay range, if you have one in mind",
+            "The name and phone number of the on-site contact"
+          ]
+        },
+        {
+          "h": "Tell us what \"good\" looks like",
+          "p": [
+            "Share what makes someone successful in the role: speed, attention to detail, being comfortable with customers. It helps us match the right person, not just any available person."
+          ]
+        },
+        {
+          "h": "Give feedback",
+          "p": [
+            "After the first shift, let us know how it went. If a worker isn't a good fit, tell us right away so we can work to send someone else."
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "temp-to-hire-for-employers",
+      "audience": "employers",
+      "date": "2026-12-16",
+      "title": "Temp-to-Hire: Try a Worker Before You Hire",
+      "description": "How temp-to-hire staffing works for employers: try a worker on the job first, then hire if it's a good fit.",
+      "summary": "Hiring the wrong person is expensive. Temp-to-hire lets you see someone's work before you commit.",
+      "sections": [
+        {
+          "h": "How it works",
+          "p": [
+            "A worker starts with you as a temp. You see how they do on the real job — their reliability, their skills and how they fit with your team. If it works out, you can hire them directly."
+          ]
+        },
+        {
+          "h": "Why businesses use it",
+          "list": [
+            "See real work before making a hiring decision",
+            "Fill the spot right away instead of waiting on a long hiring process",
+            "Recruiting, screening and payroll are handled during the temp period",
+            "If it isn't a good fit, we work to send someone else"
+          ]
+        },
+        {
+          "h": "Making it work",
+          "p": [
+            "Treat temp-to-hire workers like part of the team from day one: give them a proper introduction, clear expectations and regular feedback. People who feel welcome are more likely to want to stay.",
+            "Before the worker starts, tell us that the role could become permanent, so we can look for people who want long-term work."
+          ]
+        },
+        {
+          "h": "Questions about hiring a temp permanently?",
+          "p": [
+            "Call us and we'll explain how it works."
+          ]
+        }
+      ]
+    }
+  ]
+}
